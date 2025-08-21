@@ -1,0 +1,12 @@
+.main__billboard {
+    width: 100%;
+    height: auto;
+    position: relative;
+}
+
+
+.header__background{
+    width: 100%;
+    height: 65px;
+    background-color: var(--primary-color);
+}

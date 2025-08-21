@@ -1,0 +1,1 @@
+definiciones de TypeScript compartidas (interfaces, DTOs, tipos de entidades).

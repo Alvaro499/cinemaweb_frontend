@@ -1,0 +1,55 @@
+/* Contenedor de Gallería */
+
+
+.cards__container {
+    margin-top: 2rem;
+    padding: 1rem 0;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 2rem;
+}
+
+.card__item {
+    background-color: rgba(var(--primary-color-rgb), 0.8);
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    display: flex;
+    flex-direction: column;
+    transition: transform 0.3s ease;
+}
+
+.card__item:hover {
+    transform: translateY(-5px);
+}
+
+.card__content {
+    padding: 1rem;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+
+.card__title {
+    font-weight: bold;
+    color: var(--text-white-color);
+}
+
+.card__btn {
+    background-color: var(--secondary-color);
+    color: var(--text-white-color);
+    border: none;
+    padding: 0.5rem;
+    border-radius: 5px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.card__btn:hover {
+    background-color: var(--primary-color-dark);
+}
